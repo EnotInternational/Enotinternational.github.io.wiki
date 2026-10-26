@@ -6,9 +6,10 @@
 Используйте сущности EF только когда контекст открыт:
 Правильно ✅ Безопасно ✅ Предсказуемо ✅ 
 ```cs
-//
-public partial class ProductEdit : Form
+//Form66.cs
+public partial class Form66 : Form
 {
+	
 }
 
 ...
