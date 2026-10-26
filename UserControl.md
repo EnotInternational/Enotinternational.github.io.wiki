@@ -143,4 +143,3 @@ private void OnProductDeleted(ProductViewControl view)
 }
 ```
 
-![[43767.png]]
