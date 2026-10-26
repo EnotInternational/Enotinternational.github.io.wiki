@@ -127,16 +127,11 @@ protected override void OnLoad(EventArgs e)
     {
         foreach (Product product in model.Product)
         {
-            CreateProductView(product.ProductID);
+            ProductViewControl view = new ProductViewControl(productId);
+            view.OnDeleted += () => OnProductDeleted(view);
+            productsLayout.Controls.Add(view);
         }
     }
-}
-
-private void CreateProductView(int productId)
-{
-    ProductViewControl view = new ProductViewControl(productId);
-    view.OnDeleted += () => OnProductDeleted(view);
-    productsLayout.Controls.Add(view);
 }
 ```
 
