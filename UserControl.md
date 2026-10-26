@@ -128,10 +128,17 @@ protected override void OnLoad(EventArgs e)
         foreach (Product product in model.Product)
         {
             ProductViewControl view = new ProductViewControl(productId);
-            view.OnDeleted += () => OnProductDeleted(view);
+            view.OnDeleted += () => OnProductDeleted(view); 
             productsLayout.Controls.Add(view);
+            // Не обязательно. Подписываемся на событие OnDeleted формы 
+            // (мы объявляли его в коде UserControl выше для того чтобы понять когда кнопка Delete на форме нажата
         }
     }
+}
+
+private void OnProductDeleted(ProductViewControl view)
+{
+    productsLayout.Controls.Remove(view);
 }
 ```
 
