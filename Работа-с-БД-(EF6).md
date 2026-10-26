@@ -67,7 +67,7 @@ public partial class Form66 : Form
 //ProductEdit.cs
 public partial class ProductEdit : Form
 {
-    private Product product;
+    private Product product; // при дальнейшем исползовании он может оказаться NULL, хотя мы его и записывали в переменную
     
     public ProductEdit(Product product)
     {
