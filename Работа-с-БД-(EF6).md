@@ -32,17 +32,24 @@ public partial class SomeClass: Form
 ```cs
 public partial class SomeClass: Form
 {
-   protected override void OnLoad(EventArgs e)
-   {
-       base.OnLoad(e);
-
-       using(MainModel model = new MainModel())
-       {
-           foreach (Product product in model.Product)
-           {
-               CreateProductView(product.ProductID);
-           }
-       }
-   }
+	protected override void OnLoad(EventArgs e)
+	{
+	   base.OnLoad(e);
+	
+	   using(MainModel model = new MainModel())
+	   {
+		   foreach (Product product in model.Product)
+		   {
+			   CreateProductView(product.ProductID);
+		   }
+	   }
+	}
+   
+	private void CreateProductView(int productId)
+	{
+		ProductViewControl view = new ProductViewControl(productId);
+		view.OnDeleted += () => OnProductDeleted(view);
+		productsLayout.Controls.Add(view);
+	}
 }
 ```
