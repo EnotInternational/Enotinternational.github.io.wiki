@@ -18,10 +18,11 @@ public partial class Form66 : Form
 		    using(MainModel model = new MainModel())
 			{
 				model
+				
+				productEdit = new ProductEdit();
+		        productEdit.Show();
 			}
-	        productEdit = new ProductEdit();
-	        productEdit.controlParent = false;
-	        productEdit.Show();
+	        
 	        return;
 	    }
 	}
