@@ -23,7 +23,7 @@ protected override void OnLoad(EventArgs e)
 }
 ```
 * Dispose, вызывающийся при удалении UserControl:
-```
+```cs
 protected override void Dispose(bool disposing)
 {
     base.Dispose(disposing);
