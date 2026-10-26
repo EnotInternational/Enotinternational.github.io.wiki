@@ -20,7 +20,7 @@ public partial class SomeClass: Form
            }
        }
    }
-   private void CreateProductView(int productId)
+   private void CreateProductView(int productId) //
    {
        ProductViewControl view = new ProductViewControl(productId);
        view.OnDeleted += () => OnProductDeleted(view);
