@@ -11,20 +11,14 @@ public partial class Form66 : Form
 {
 	private void addButton_Click(object sender, EventArgs e)
 	{
-	    if(productEdit == null)
-	    {
-		    int productId = productIdNumbericUpDown.Value; // 
-		    
-		    using(MainModel model = new MainModel())
-			{
-				model
-				
-				productEdit = new ProductEdit(productId);
-		        productEdit.Show();
-			}
-	        
-	        return;
-	    }
+		using(MainModel model = new MainModel())
+		{
+			Product product;
+			//Как-то получаем нужный нам продукт
+			
+			productEdit = new ProductEdit(productId);
+			productEdit.Show();
+		}
 	}
 }
 
