@@ -6,19 +6,26 @@
 Используйте сущности EF только когда контекст открыт:
 Правильно ✅ Безопасно ✅ Предсказуемо ✅ 
 ```cs
-public partial class ProductEdit : AuthApp.BaseUserForm
+//
+public partial class ProductEdit : Form
+{
+}
+
+...
+//ProductEdit.cs
+public partial class ProductEdit : Form
 {
     public event Action<int> OnSaved;
     private int? productId;
-    public ProductEdit()
-    {
-        InitializeComponent();
-    }
+    
     public ProductEdit(int productId)
     {
         InitializeComponent();
-        this.productId = productId;
+        this.productId = productId; // Сохраняем просто Id объекта
     }
+    
+    
+    ...
 }
 ```
 Щмерть в нищите ❌❌❌:
