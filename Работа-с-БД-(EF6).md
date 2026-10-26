@@ -21,7 +21,6 @@ public partial class Form66 : Form
 			}
 	        productEdit = new ProductEdit();
 	        productEdit.controlParent = false;
-	        productEdit.OnSaved += (int productId) => CreateProductView(productId);
 	        productEdit.Show();
 	        return;
 	    }
