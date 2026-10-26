@@ -13,7 +13,7 @@ public partial class Form66 : Form
 	{
 	    if(productEdit == null)
 	    {
-		    int productId = //... Берём откуда нибудь
+		    int productId = productIdNumbericUpDown.Value; // 
 	        productEdit = new ProductEdit();
 	        productEdit.controlParent = false;
 	        productEdit.OnSaved += (int productId) => CreateProductView(productId);
