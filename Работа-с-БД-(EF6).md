@@ -13,6 +13,7 @@ public partial class Form66 : Form
 	{
 	    if(productEdit == null)
 	    {
+		    int productId = //... Берём откуда нибудь
 	        productEdit = new ProductEdit();
 	        productEdit.controlParent = false;
 	        productEdit.OnSaved += (int productId) => CreateProductView(productId);
