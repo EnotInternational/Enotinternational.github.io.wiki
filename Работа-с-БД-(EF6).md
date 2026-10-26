@@ -62,7 +62,6 @@ public partial class Form66 : Form
 //ProductEdit.cs
 public partial class ProductEdit : Form
 {
-    public event Action<int> OnSaved;
     private Product product;
     
     public ProductEdit(Product product)
@@ -73,3 +72,6 @@ public partial class ProductEdit : Form
 	...
 }
 ```
+
+**Почему?** Потому что объекты БД живут **ТОЛЬКО пока жива модель (MainModel)**. А MainModel удаляется когда:
+- 
