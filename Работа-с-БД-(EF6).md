@@ -9,6 +9,7 @@
 //Form66.cs
 public partial class Form66 : Form
 {
+	...
 	private void addButton_Click(object sender, EventArgs e)
 	{
 		using(MainModel model = new MainModel())
@@ -16,10 +17,11 @@ public partial class Form66 : Form
 			Product product;
 			//Как-то получаем нужный нам продукт
 			
-			productEdit = new ProductEdit(productId);
+			productEdit = new ProductEdit(product.productId); //Передаём просто Id объекта
 			productEdit.Show();
 		}
 	}
+	...
 }
 
 ...
@@ -34,9 +36,7 @@ public partial class ProductEdit : Form
         InitializeComponent();
         this.productId = productId; // Сохраняем просто Id объекта
     }
-    
-    
-    ...
+	...
 }
 ```
 Щмерть в нищите ❌❌❌:
