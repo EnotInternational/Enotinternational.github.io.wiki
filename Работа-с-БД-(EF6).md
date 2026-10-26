@@ -74,4 +74,4 @@ public partial class ProductEdit : Form
 ```
 
 **Почему?** Потому что объекты БД живут **ТОЛЬКО пока жива модель (MainModel)**. А MainModel удаляется когда:
-- 
+- завершается блок using
