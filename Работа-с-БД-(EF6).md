@@ -7,6 +7,8 @@
    или
 - вызывается Dispose() у модели
 
+
+
 Используйте сущности EF только когда контекст открыт:
 Правильно ✅ Безопасно ✅ Предсказуемо ✅ 
 ```cs
@@ -67,7 +69,7 @@ public partial class Form66 : Form
 //ProductEdit.cs
 public partial class ProductEdit : Form
 {
-    private Product product; // при дальнейшем исползовании он может оказаться NULL, хотя мы его и записывали в переменную
+    private Product product; // при дальнейшем исползовании он может оказаться NULL, хотя мы его и записывали в переменную ❗
     
     public ProductEdit(Product product)
     {
