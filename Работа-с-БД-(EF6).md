@@ -52,7 +52,7 @@ public partial class Form66 : Form
 			Product product;
 			//Как-то получаем нужный нам продукт
 			
-			productEdit = new ProductEdit(product); //Передаём 
+			productEdit = new ProductEdit(product); //Передаём сам объект БД 
 			productEdit.Show();
 		}
 	}
