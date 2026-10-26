@@ -14,6 +14,11 @@ public partial class Form66 : Form
 	    if(productEdit == null)
 	    {
 		    int productId = productIdNumbericUpDown.Value; // 
+		    
+		    using(MainModel model = new MainModel())
+			{
+				model
+			}
 	        productEdit = new ProductEdit();
 	        productEdit.controlParent = false;
 	        productEdit.OnSaved += (int productId) => CreateProductView(productId);
