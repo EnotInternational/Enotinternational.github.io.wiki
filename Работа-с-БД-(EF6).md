@@ -19,7 +19,7 @@ public partial class Form66 : Form
 			{
 				model
 				
-				productEdit = new ProductEdit();
+				productEdit = new ProductEdit(productId);
 		        productEdit.Show();
 			}
 	        
