@@ -58,7 +58,7 @@ public partial class Form66 : Form
 			productEdit = new ProductEdit(product); //Передаём сам объект БД ❌
 			productEdit.Show();
 		}
-		// Product уже может быть NULL ❗
+		// Product удаляется вместе с моделью, он тут уже может быть NULL ❗
 	}
 	...
 }
