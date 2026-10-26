@@ -74,7 +74,7 @@ public partial class ProductEdit : Form
     public ProductEdit(Product product)
     {
         InitializeComponent();
-        this.productId = productId; // Сохраняем просто объект БД ❌
+        this.product = product; // Сохраняем просто объект БД ❌
     }
 	...
 }
