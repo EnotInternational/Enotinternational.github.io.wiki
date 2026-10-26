@@ -9,7 +9,17 @@
 //Form66.cs
 public partial class Form66 : Form
 {
-	
+	private void addButton_Click(object sender, EventArgs e)
+	{
+	    if(productEdit == null)
+	    {
+	        productEdit = new ProductEdit();
+	        productEdit.controlParent = false;
+	        productEdit.OnSaved += (int productId) => CreateProductView(productId);
+	        productEdit.Show();
+	        return;
+	    }
+	}
 }
 
 ...
