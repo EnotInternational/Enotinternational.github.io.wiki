@@ -28,8 +28,7 @@ public partial class Form66 : Form
 //ProductEdit.cs
 public partial class ProductEdit : Form
 {
-    public event Action<int> OnSaved;
-    private int? productId;
+    private int productId;
     
     public ProductEdit(int productId)
     {
