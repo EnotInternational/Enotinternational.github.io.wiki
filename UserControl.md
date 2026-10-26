@@ -36,6 +36,7 @@ UserControl сам по себе может иметь любые элемент
 # Пример
 <img width="459" height="122" alt="image" src="https://github.com/user-attachments/assets/39456587-d801-46f3-bdd0-14963c0f5974" />
 Сам UserControl:
+
 ```cs
 public partial class ProductViewControl : UserControl
 {
@@ -113,10 +114,10 @@ public partial class ProductViewControl : UserControl
         OnDeleted?.Invoke();
     }
 }
-
 ```
 
 Его использование (код в форме):
+
 ```cs
 protected override void OnLoad(EventArgs e)
 {
