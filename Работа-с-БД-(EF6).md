@@ -79,5 +79,3 @@ public partial class ProductEdit : Form
 	...
 }
 ```
-
-# Для каждой операции создавайте новый контекст (модель)
