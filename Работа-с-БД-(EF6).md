@@ -41,26 +41,36 @@ public partial class ProductEdit : Form
 ```
 Щмерть в нищите ❌❌❌:
 ```cs
-public partial class SomeClass: Form
+//Form66.cs
+public partial class Form66 : Form
 {
-	protected override void OnLoad(EventArgs e)
+	...
+	private void addButton_Click(object sender, EventArgs e)
 	{
-	   base.OnLoad(e);
-	
-	   using(MainModel model = new MainModel())
-	   {
-		   foreach (Product product in model.Product)
-		   {
-			   CreateProductView(product.ProductID);
-		   }
-	   }
+		using(MainModel model = new MainModel())
+		{
+			Product product;
+			//Как-то получаем нужный нам продукт
+			
+			productEdit = new ProductEdit(product); //Передаём 
+			productEdit.Show();
+		}
 	}
-   
-	private void CreateProductView(int productId)
-	{
-		ProductViewControl view = new ProductViewControl(productId);
-		view.OnDeleted += () => OnProductDeleted(view);
-		productsLayout.Controls.Add(view);
-	}
+	...
+}
+
+...
+//ProductEdit.cs
+public partial class ProductEdit : Form
+{
+    public event Action<int> OnSaved;
+    private int? productId;
+    
+    public ProductEdit(int productId)
+    {
+        InitializeComponent();
+        this.productId = productId; // Сохраняем просто Id объекта
+    }
+	...
 }
 ```
