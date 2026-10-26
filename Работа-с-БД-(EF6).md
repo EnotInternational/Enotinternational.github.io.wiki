@@ -64,12 +64,12 @@ public partial class Form66 : Form
 public partial class ProductEdit : Form
 {
     public event Action<int> OnSaved;
-    private int? productId;
+    private Product product;
     
-    public ProductEdit(int productId)
+    public ProductEdit(Product product)
     {
         InitializeComponent();
-        this.productId = productId; // Сохраняем просто Id объекта
+        this.productId = productId; // Сохраняем просто объект БД ❌
     }
 	...
 }
