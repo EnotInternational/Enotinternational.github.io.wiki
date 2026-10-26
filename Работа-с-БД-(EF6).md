@@ -58,6 +58,7 @@ public partial class Form66 : Form
 			productEdit = new ProductEdit(product); //Передаём сам объект БД ❌
 			productEdit.Show();
 		}
+		// 
 	}
 	...
 }
